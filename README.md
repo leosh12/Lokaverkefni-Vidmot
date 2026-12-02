@@ -1,0 +1,1 @@
+This game will have the player draw a creature (or anything else) using touch (or the mouse), the creature will be saved and then you have to take care of it as it "comes alive"
