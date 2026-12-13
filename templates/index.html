@@ -7,9 +7,25 @@
 
     <link rel="stylesheet" href="../static/css/style.css">
 </head>
-<body>
-    
 
-    <link rel="stylesheet" href="../static/js/main.js">
+<body>
+
+    <section id="drawScreen">
+        <svg id="pad" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg"></svg>
+        <button id="undo">Undo</button>
+        <button id="hatch">Hatch my pet!</button>
+    </section>
+
+    <section id="petScreen" hidden>
+        <div id="room"><img id="sprite" alt="Your pet"></div>
+        <p id="mood"></p>
+        <progress id="food" max="100"></progress> Food<br>
+        <progress id="fun" max="100"></progress> Fun<br>
+        <button id="feed">Feed</button>
+        <button id="play">Play</button>
+    </section>
+
+    <script src="../static/js/main.js"></script>
+    
 </body>
 </html>
